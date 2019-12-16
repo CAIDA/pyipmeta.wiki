@@ -1,17 +1,16 @@
 # Installation
 
 Install the python package first: `sudo python setup.py install`
-Install service
 
-# Current Deployment
+Install and start service:
+```bash
+sudo cp ipmeta.service /etc/systemd/system/
+sudo systemctl daemon-reload
+sudo systemctl enable ipmeta
+sudo systemctl start ipmeta
+```
 
-SSH host:
-```
-Host ipmeta
-    Hostname 10.250.0.4
-    IdentityFile ~/.ssh/id_rsa.caida-ops
-    User limbo
-```
+# Example Usage
 
 Python util code:
 
