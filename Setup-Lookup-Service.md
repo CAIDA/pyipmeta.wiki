@@ -1,6 +1,8 @@
 # Installation
 
-Install the python package first: `sudo python setup.py install`
+Install the python package first:
+- https://github.com/CAIDA/pyipmeta#pre-requisites
+- https://github.com/CAIDA/pyipmeta#install-pyipmeta
 
 Install and start service:
 ```bash
